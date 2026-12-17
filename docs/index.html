@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-app="deepwork">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deep Work</title>
+<meta name="description" content="A focus timer with Pomodoro presets, ambient sounds, daily goals and stats.">
+<meta name="theme-color" content="#18163a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Deep Work">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="kit.css">
+<style>
+  html, body { background:linear-gradient(var(--t1), var(--t2)) fixed; color:var(--tx); min-height:100% }
+  :root { --t1:#18163A; --t2:#3E2C78; --acc:#7C94FF; --brk:#5EE6B5; --tx:#fff; --card:rgba(255,255,255,.09); --line:rgba(255,255,255,.14); --sub:rgba(255,255,255,.65); --bg:transparent }
+  .light { --card:rgba(255,255,255,.65); --line:rgba(0,0,0,.1); --sub:rgba(0,0,0,.55) }
+  nav.tabs { background:color-mix(in srgb, var(--t1) 85%, transparent) } nav.tabs button { color:var(--sub) } nav.tabs button.on { color:var(--tx) }
+  .sheet { background:var(--t1); color:var(--tx) } .sheet .bar { background:var(--t1) } .field { background:var(--card) } .field select option { color:#000 }
+  .phase { text-align:center; font-weight:700; letter-spacing:2px; text-transform:uppercase; font-size:14px; margin-top:8px; color:var(--pc) }
+  .ring { position:relative; width:min(78vw,320px); aspect-ratio:1; margin:14px auto 8px }
+  .ring svg { width:100%; height:100%; transform:rotate(-90deg) } .ring .time { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center }
+  .ring .time b { font:300 clamp(56px,17vw,76px) ui-rounded,-apple-system,system-ui; font-variant-numeric:tabular-nums; letter-spacing:-1px }
+  .dots { display:flex; gap:8px; justify-content:center; margin:6px 0 } .dots i { width:10px; height:10px; border-radius:50%; border:2px solid var(--pc) } .dots i.on { background:var(--pc) }
+  .ctrl { display:flex; gap:22px; justify-content:center; align-items:center; margin:16px 0 }
+  .ctrl .main { width:80px; height:80px; border-radius:50%; font-size:30px; background:var(--pc); color:var(--t1) } .ctrl .sm { width:54px; height:54px; border-radius:50%; background:var(--card); color:var(--tx); font-size:20px; padding:0 }
+  input.intent { width:100%; font:17px -apple-system,system-ui; padding:13px 14px; border-radius:12px; border:0; background:var(--card); color:var(--tx); text-align:center; outline:none }
+  input.intent::placeholder { color:var(--sub) }
+  .soundbar { display:flex; gap:8px; overflow-x:auto; padding:4px 0 } .soundbar .chip { background:var(--card); color:var(--tx); border-color:var(--line); white-space:nowrap }
+  .soundbar .chip.on { background:var(--pc); color:var(--t1) }
+  .themes { display:grid; grid-template-columns:repeat(4,1fr); gap:10px } .themes div { aspect-ratio:1; border-radius:14px; display:flex; align-items:flex-end; justify-content:center; font-size:12px; font-weight:700; padding:6px; cursor:pointer; border:3px solid transparent }
+  .themes div.on { border-color:var(--tx) }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
