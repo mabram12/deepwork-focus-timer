@@ -1,0 +1,7 @@
+*.xcodeproj/
+DeepWork/Info.plist
+build/
+Payload/
+*.ipa
+.DS_Store
+xcuserdata/
